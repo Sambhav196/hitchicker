@@ -1,0 +1,242 @@
+Using device: cpu
+Image batch dimensions: torch.Size([64, 1, 28, 28])
+Image label dimensions: torch.Size([64])
+Saved sample image grid to sample_images.png
+MLP(
+  (network): Sequential(
+    (0): Flatten(start_dim=1, end_dim=-1)
+    (1): Linear(in_features=784, out_features=128, bias=True)
+    (2): BatchNorm1d(128, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+    (3): ReLU()
+    (4): Dropout(p=0.5, inplace=False)
+    (5): Linear(in_features=128, out_features=64, bias=True)
+    (6): BatchNorm1d(64, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+    (7): ReLU()
+    (8): Dropout(p=0.3, inplace=False)
+    (9): Linear(in_features=64, out_features=10, bias=True)
+  )
+)
+Epoch:  1 / 20 | Batch  0 / 843 | Loss: 2.3519
+Epoch:  1 / 20 | Batch  100 / 843 | Loss: 0.4891
+Epoch:  1 / 20 | Batch  200 / 843 | Loss: 0.5487
+Epoch:  1 / 20 | Batch  300 / 843 | Loss: 0.7495
+Epoch:  1 / 20 | Batch  400 / 843 | Loss: 0.5324
+Epoch:  1 / 20 | Batch  500 / 843 | Loss: 0.3021
+Epoch:  1 / 20 | Batch  600 / 843 | Loss: 0.3212
+Epoch:  1 / 20 | Batch  700 / 843 | Loss: 0.2413
+Epoch:  1 / 20 | Batch  800 / 843 | Loss: 0.3850
+Epoch:  1 / 20 | Train: 95.21% | Validation: 96.10%
+Time elapsed:  0.5237390756607055  min
+Epoch:  2 / 20 | Batch  0 / 843 | Loss: 0.2380
+Epoch:  2 / 20 | Batch  100 / 843 | Loss: 0.4930
+Epoch:  2 / 20 | Batch  200 / 843 | Loss: 0.4163
+Epoch:  2 / 20 | Batch  300 / 843 | Loss: 0.3315
+Epoch:  2 / 20 | Batch  400 / 843 | Loss: 0.1448
+Epoch:  2 / 20 | Batch  500 / 843 | Loss: 0.2741
+Epoch:  2 / 20 | Batch  600 / 843 | Loss: 0.2061
+Epoch:  2 / 20 | Batch  700 / 843 | Loss: 0.0896
+Epoch:  2 / 20 | Batch  800 / 843 | Loss: 0.1507
+Epoch:  2 / 20 | Train: 96.22% | Validation: 96.67%
+Time elapsed:  1.0349849462509155  min
+Epoch:  3 / 20 | Batch  0 / 843 | Loss: 0.2439
+Epoch:  3 / 20 | Batch  100 / 843 | Loss: 0.2627
+Epoch:  3 / 20 | Batch  200 / 843 | Loss: 0.3714
+Epoch:  3 / 20 | Batch  300 / 843 | Loss: 0.3732
+Epoch:  3 / 20 | Batch  400 / 843 | Loss: 0.4246
+Epoch:  3 / 20 | Batch  500 / 843 | Loss: 0.2254
+Epoch:  3 / 20 | Batch  600 / 843 | Loss: 0.4068
+Epoch:  3 / 20 | Batch  700 / 843 | Loss: 0.1946
+Epoch:  3 / 20 | Batch  800 / 843 | Loss: 0.1408
+Epoch:  3 / 20 | Train: 96.58% | Validation: 97.13%
+Time elapsed:  1.5502989570299783  min
+Epoch:  4 / 20 | Batch  0 / 843 | Loss: 0.2540
+Epoch:  4 / 20 | Batch  100 / 843 | Loss: 0.2218
+Epoch:  4 / 20 | Batch  200 / 843 | Loss: 0.1588
+Epoch:  4 / 20 | Batch  300 / 843 | Loss: 0.3334
+Epoch:  4 / 20 | Batch  400 / 843 | Loss: 0.3304
+Epoch:  4 / 20 | Batch  500 / 843 | Loss: 0.4023
+Epoch:  4 / 20 | Batch  600 / 843 | Loss: 0.0887
+Epoch:  4 / 20 | Batch  700 / 843 | Loss: 0.1853
+Epoch:  4 / 20 | Batch  800 / 843 | Loss: 0.3347
+Epoch:  4 / 20 | Train: 96.90% | Validation: 97.28%
+Time elapsed:  2.0589130322138467  min
+Epoch:  5 / 20 | Batch  0 / 843 | Loss: 0.2303
+Epoch:  5 / 20 | Batch  100 / 843 | Loss: 0.1699
+Epoch:  5 / 20 | Batch  200 / 843 | Loss: 0.4574
+Epoch:  5 / 20 | Batch  300 / 843 | Loss: 0.2040
+Epoch:  5 / 20 | Batch  400 / 843 | Loss: 0.2472
+Epoch:  5 / 20 | Batch  500 / 843 | Loss: 0.3280
+Epoch:  5 / 20 | Batch  600 / 843 | Loss: 0.2989
+Epoch:  5 / 20 | Batch  700 / 843 | Loss: 0.3573
+Epoch:  5 / 20 | Batch  800 / 843 | Loss: 0.2185
+Epoch:  5 / 20 | Train: 97.23% | Validation: 97.43%
+Time elapsed:  2.5892184495925905  min
+Epoch:  6 / 20 | Batch  0 / 843 | Loss: 0.1827
+Epoch:  6 / 20 | Batch  100 / 843 | Loss: 0.1600
+Epoch:  6 / 20 | Batch  200 / 843 | Loss: 0.2828
+Epoch:  6 / 20 | Batch  300 / 843 | Loss: 0.2609
+Epoch:  6 / 20 | Batch  400 / 843 | Loss: 0.3091
+Epoch:  6 / 20 | Batch  500 / 843 | Loss: 0.2856
+Epoch:  6 / 20 | Batch  600 / 843 | Loss: 0.3911
+Epoch:  6 / 20 | Batch  700 / 843 | Loss: 0.2471
+Epoch:  6 / 20 | Batch  800 / 843 | Loss: 0.2782
+Epoch:  6 / 20 | Train: 97.18% | Validation: 97.33%
+Time elapsed:  3.177944286664327  min
+Epoch:  7 / 20 | Batch  0 / 843 | Loss: 0.2282
+Epoch:  7 / 20 | Batch  100 / 843 | Loss: 0.4422
+Epoch:  7 / 20 | Batch  200 / 843 | Loss: 0.1593
+Epoch:  7 / 20 | Batch  300 / 843 | Loss: 0.3336
+Epoch:  7 / 20 | Batch  400 / 843 | Loss: 0.2439
+Epoch:  7 / 20 | Batch  500 / 843 | Loss: 0.2245
+Epoch:  7 / 20 | Batch  600 / 843 | Loss: 0.2430
+Epoch:  7 / 20 | Batch  700 / 843 | Loss: 0.1316
+Epoch:  7 / 20 | Batch  800 / 843 | Loss: 0.1043
+Epoch:  7 / 20 | Train: 97.39% | Validation: 97.47%
+Time elapsed:  3.735318601131439  min
+Epoch:  8 / 20 | Batch  0 / 843 | Loss: 0.2465
+Epoch:  8 / 20 | Batch  100 / 843 | Loss: 0.0763
+Epoch:  8 / 20 | Batch  200 / 843 | Loss: 0.3799
+Epoch:  8 / 20 | Batch  300 / 843 | Loss: 0.1512
+Epoch:  8 / 20 | Batch  400 / 843 | Loss: 0.1780
+Epoch:  8 / 20 | Batch  500 / 843 | Loss: 0.2541
+Epoch:  8 / 20 | Batch  600 / 843 | Loss: 0.1373
+Epoch:  8 / 20 | Batch  700 / 843 | Loss: 0.4373
+Epoch:  8 / 20 | Batch  800 / 843 | Loss: 0.2682
+Epoch:  8 / 20 | Train: 97.24% | Validation: 97.42%
+Time elapsed:  4.285702792803447  min
+Epoch:  9 / 20 | Batch  0 / 843 | Loss: 0.1082
+Epoch:  9 / 20 | Batch  100 / 843 | Loss: 0.1118
+Epoch:  9 / 20 | Batch  200 / 843 | Loss: 0.1238
+Epoch:  9 / 20 | Batch  300 / 843 | Loss: 0.2043
+Epoch:  9 / 20 | Batch  400 / 843 | Loss: 0.1782
+Epoch:  9 / 20 | Batch  500 / 843 | Loss: 0.0902
+Epoch:  9 / 20 | Batch  600 / 843 | Loss: 0.2452
+Epoch:  9 / 20 | Batch  700 / 843 | Loss: 0.1659
+Epoch:  9 / 20 | Batch  800 / 843 | Loss: 0.2091
+Epoch:  9 / 20 | Train: 97.45% | Validation: 97.45%
+Time elapsed:  4.924834175904592  min
+Epoch:  10 / 20 | Batch  0 / 843 | Loss: 0.1084
+Epoch:  10 / 20 | Batch  100 / 843 | Loss: 0.1917
+Epoch:  10 / 20 | Batch  200 / 843 | Loss: 0.1476
+Epoch:  10 / 20 | Batch  300 / 843 | Loss: 0.1334
+Epoch:  10 / 20 | Batch  400 / 843 | Loss: 0.4094
+Epoch:  10 / 20 | Batch  500 / 843 | Loss: 0.1666
+Epoch:  10 / 20 | Batch  600 / 843 | Loss: 0.4469
+Epoch:  10 / 20 | Batch  700 / 843 | Loss: 0.0730
+Epoch:  10 / 20 | Batch  800 / 843 | Loss: 0.1485
+Epoch:  10 / 20 | Train: 97.63% | Validation: 97.80%
+Time elapsed:  5.445117477575938  min
+Epoch:  11 / 20 | Batch  0 / 843 | Loss: 0.0721
+Epoch:  11 / 20 | Batch  100 / 843 | Loss: 0.3506
+Epoch:  11 / 20 | Batch  200 / 843 | Loss: 0.1403
+Epoch:  11 / 20 | Batch  300 / 843 | Loss: 0.2325
+Epoch:  11 / 20 | Batch  400 / 843 | Loss: 0.1132
+Epoch:  11 / 20 | Batch  500 / 843 | Loss: 0.1186
+Epoch:  11 / 20 | Batch  600 / 843 | Loss: 0.3673
+Epoch:  11 / 20 | Batch  700 / 843 | Loss: 0.1447
+Epoch:  11 / 20 | Batch  800 / 843 | Loss: 0.2055
+Epoch:  11 / 20 | Train: 97.56% | Validation: 97.52%
+Time elapsed:  6.048109749952952  min
+Epoch:  12 / 20 | Batch  0 / 843 | Loss: 0.2555
+Epoch:  12 / 20 | Batch  100 / 843 | Loss: 0.2278
+Epoch:  12 / 20 | Batch  200 / 843 | Loss: 0.1212
+Epoch:  12 / 20 | Batch  300 / 843 | Loss: 0.0979
+Epoch:  12 / 20 | Batch  400 / 843 | Loss: 0.2566
+Epoch:  12 / 20 | Batch  500 / 843 | Loss: 0.1989
+Epoch:  12 / 20 | Batch  600 / 843 | Loss: 0.3007
+Epoch:  12 / 20 | Batch  700 / 843 | Loss: 0.4897
+Epoch:  12 / 20 | Batch  800 / 843 | Loss: 0.1147
+Epoch:  12 / 20 | Train: 97.74% | Validation: 97.53%
+Time elapsed:  6.613228007157644  min
+Epoch:  13 / 20 | Batch  0 / 843 | Loss: 0.3771
+Epoch:  13 / 20 | Batch  100 / 843 | Loss: 0.2245
+Epoch:  13 / 20 | Batch  200 / 843 | Loss: 0.1205
+Epoch:  13 / 20 | Batch  300 / 843 | Loss: 0.1940
+Epoch:  13 / 20 | Batch  400 / 843 | Loss: 0.1995
+Epoch:  13 / 20 | Batch  500 / 843 | Loss: 0.3334
+Epoch:  13 / 20 | Batch  600 / 843 | Loss: 0.2412
+Epoch:  13 / 20 | Batch  700 / 843 | Loss: 0.3249
+Epoch:  13 / 20 | Batch  800 / 843 | Loss: 0.1327
+Epoch:  13 / 20 | Train: 97.76% | Validation: 97.68%
+Time elapsed:  7.183044079939524  min
+Epoch:  14 / 20 | Batch  0 / 843 | Loss: 0.1518
+Epoch:  14 / 20 | Batch  100 / 843 | Loss: 0.2318
+Epoch:  14 / 20 | Batch  200 / 843 | Loss: 0.3833
+Epoch:  14 / 20 | Batch  300 / 843 | Loss: 0.2118
+Epoch:  14 / 20 | Batch  400 / 843 | Loss: 0.3035
+Epoch:  14 / 20 | Batch  500 / 843 | Loss: 0.3399
+Epoch:  14 / 20 | Batch  600 / 843 | Loss: 0.0739
+Epoch:  14 / 20 | Batch  700 / 843 | Loss: 0.3400
+Epoch:  14 / 20 | Batch  800 / 843 | Loss: 0.2928
+Epoch:  14 / 20 | Train: 97.80% | Validation: 97.82%
+Time elapsed:  7.695422104994456  min
+Epoch:  15 / 20 | Batch  0 / 843 | Loss: 0.1200
+Epoch:  15 / 20 | Batch  100 / 843 | Loss: 0.1916
+Epoch:  15 / 20 | Batch  200 / 843 | Loss: 0.3440
+Epoch:  15 / 20 | Batch  300 / 843 | Loss: 0.3851
+Epoch:  15 / 20 | Batch  400 / 843 | Loss: 0.3022
+Epoch:  15 / 20 | Batch  500 / 843 | Loss: 0.2693
+Epoch:  15 / 20 | Batch  600 / 843 | Loss: 0.3433
+Epoch:  15 / 20 | Batch  700 / 843 | Loss: 0.3263
+Epoch:  15 / 20 | Batch  800 / 843 | Loss: 0.3148
+Epoch:  15 / 20 | Train: 97.74% | Validation: 97.63%
+Time elapsed:  8.206373278299967  min
+Epoch:  16 / 20 | Batch  0 / 843 | Loss: 0.2886
+Epoch:  16 / 20 | Batch  100 / 843 | Loss: 0.4048
+Epoch:  16 / 20 | Batch  200 / 843 | Loss: 0.2499
+Epoch:  16 / 20 | Batch  300 / 843 | Loss: 0.0595
+Epoch:  16 / 20 | Batch  400 / 843 | Loss: 0.2042
+Epoch:  16 / 20 | Batch  500 / 843 | Loss: 0.3023
+Epoch:  16 / 20 | Batch  600 / 843 | Loss: 0.3622
+Epoch:  16 / 20 | Batch  700 / 843 | Loss: 0.1606
+Epoch:  16 / 20 | Batch  800 / 843 | Loss: 0.1345
+Epoch:  16 / 20 | Train: 97.90% | Validation: 97.93%
+Time elapsed:  8.701202579339345  min
+Epoch:  17 / 20 | Batch  0 / 843 | Loss: 0.2094
+Epoch:  17 / 20 | Batch  100 / 843 | Loss: 0.0863
+Epoch:  17 / 20 | Batch  200 / 843 | Loss: 0.1447
+Epoch:  17 / 20 | Batch  300 / 843 | Loss: 0.3029
+Epoch:  17 / 20 | Batch  400 / 843 | Loss: 0.0420
+Epoch:  17 / 20 | Batch  500 / 843 | Loss: 0.2216
+Epoch:  17 / 20 | Batch  600 / 843 | Loss: 0.1816
+Epoch:  17 / 20 | Batch  700 / 843 | Loss: 0.2002
+Epoch:  17 / 20 | Batch  800 / 843 | Loss: 0.1148
+Epoch:  17 / 20 | Train: 97.82% | Validation: 97.67%
+Time elapsed:  9.196442147095999  min
+Epoch:  18 / 20 | Batch  0 / 843 | Loss: 0.4225
+Epoch:  18 / 20 | Batch  100 / 843 | Loss: 0.2080
+Epoch:  18 / 20 | Batch  200 / 843 | Loss: 0.0571
+Epoch:  18 / 20 | Batch  300 / 843 | Loss: 0.2325
+Epoch:  18 / 20 | Batch  400 / 843 | Loss: 0.2647
+Epoch:  18 / 20 | Batch  500 / 843 | Loss: 0.2212
+Epoch:  18 / 20 | Batch  600 / 843 | Loss: 0.3363
+Epoch:  18 / 20 | Batch  700 / 843 | Loss: 0.3404
+Epoch:  18 / 20 | Batch  800 / 843 | Loss: 0.3936
+Epoch:  18 / 20 | Train: 98.01% | Validation: 98.07%
+Time elapsed:  9.732734803358714  min
+Epoch:  19 / 20 | Batch  0 / 843 | Loss: 0.2017
+Epoch:  19 / 20 | Batch  100 / 843 | Loss: 0.1308
+Epoch:  19 / 20 | Batch  200 / 843 | Loss: 0.2169
+Epoch:  19 / 20 | Batch  300 / 843 | Loss: 0.1639
+Epoch:  19 / 20 | Batch  400 / 843 | Loss: 0.1023
+Epoch:  19 / 20 | Batch  500 / 843 | Loss: 0.2383
+Epoch:  19 / 20 | Batch  600 / 843 | Loss: 0.2203
+Epoch:  19 / 20 | Batch  700 / 843 | Loss: 0.1016
+Epoch:  19 / 20 | Batch  800 / 843 | Loss: 0.1486
+Epoch:  19 / 20 | Train: 97.91% | Validation: 98.00%
+Time elapsed:  10.273047606150309  min
+Epoch:  20 / 20 | Batch  0 / 843 | Loss: 0.0646
+Epoch:  20 / 20 | Batch  100 / 843 | Loss: 0.0822
+Epoch:  20 / 20 | Batch  200 / 843 | Loss: 0.1432
+Epoch:  20 / 20 | Batch  300 / 843 | Loss: 0.0776
+Epoch:  20 / 20 | Batch  400 / 843 | Loss: 0.1378
+Epoch:  20 / 20 | Batch  500 / 843 | Loss: 0.2415
+Epoch:  20 / 20 | Batch  600 / 843 | Loss: 0.1843
+Epoch:  20 / 20 | Batch  700 / 843 | Loss: 0.1414
+Epoch:  20 / 20 | Batch  800 / 843 | Loss: 0.1144
+Epoch:  20 / 20 | Train: 97.98% | Validation: 97.70%
+Time elapsed:  10.763003810246785  min
+Total Training Time: 10.76 min
+Test accuracy 96.95%
+Saved loss plot to minibatch_loss.png
+Saved accuracy plot to accuracy.png
