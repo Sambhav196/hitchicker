@@ -220,5 +220,3 @@ Epoch:  20 / 20 | Train: 97.98% | Validation: 97.70%
 Time elapsed:  10.763003810246785  min
 Total Training Time: 10.76 min
 Test accuracy 96.95%
-Saved loss plot to minibatch_loss.png
-Saved accuracy plot to accuracy.png
