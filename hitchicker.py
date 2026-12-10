@@ -1,4 +1,3 @@
-# imports
 import torch
 import torch.nn as nn
 import torch.optim as optim
@@ -9,10 +8,10 @@ import time
 
 import numpy as np
 import matplotlib
-matplotlib.use('Agg')  # save plots to files, don't open windows
+matplotlib.use('Agg')  
 import matplotlib.pyplot as plt
 
-torch.manual_seed(123)  # for reproducibility
+torch.manual_seed(123) 
 
 # basic config
 BATCH_SIZE = 64
@@ -39,7 +38,6 @@ test_dataset = datasets.MNIST(root='./data',
                               train=False,
                               transform=transform)
 
-# hold out the last 10% of the training set for validation
 validation_fraction = 0.1
 
 num = int(validation_fraction * 60000)
@@ -68,7 +66,7 @@ for images, labels in train_loader:
     print('Image label dimensions:', labels.shape)
     break
 
-# save a few sample digits to look at
+# digits output
 plt.figure(figsize=(10, 10))
 for i, (images, labels) in enumerate(train_loader):
     for j in range(25):
@@ -78,7 +76,6 @@ for i, (images, labels) in enumerate(train_loader):
     break
 plt.savefig('sample_images.png')
 plt.close()
-print('Saved sample image grid to sample_images.png')
 
 
 # simple MLP: two hidden layers with batchnorm + dropout
@@ -199,7 +196,6 @@ plt.xlabel('Iterations')
 plt.ylabel('Loss')
 plt.savefig('minibatch_loss.png')
 plt.close()
-print('Saved loss plot to minibatch_loss.png')
 
 num_epochs = len(train_acc_list)
 
@@ -214,4 +210,3 @@ plt.ylabel('Accuracy')
 plt.legend()
 plt.savefig('accuracy.png')
 plt.close()
-print('Saved accuracy plot to accuracy.png')
